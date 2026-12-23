@@ -1,1 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="680" height="100" viewBox="0 0 680 100"><title>프로필 조회 추정치 수집 중</title><rect width="680" height="100" rx="14" fill="#0d1117"/><text x="28" y="55" fill="#c9d1d9" font-family="sans-serif" font-size="16">첫 비교값을 수집 중입니다</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="220" viewBox="0 0 680 220" role="img" aria-labelledby="title desc">
+<title id="title">최근 7일 프로필 조회수 추정</title>
+<desc id="desc">12/17: 집계 대기, 12/18: 집계 대기, 12/19: 집계 대기, 12/20: 집계 대기, 12/21: 집계 대기, 12/22: 집계 대기, 12/23: 집계 대기</desc>
+<rect x="1" y="1" width="678" height="218" rx="15" fill="#0d1117" stroke="#30363d"/>
+<g font-family="system-ui, sans-serif">
+<text x="28" y="30" fill="#e6edf3" font-size="16" font-weight="600">일일 프로필 조회수 (추정)</text>
+<path d="M 66 168 H 622" stroke="#30363d"/>
+<text x="51" y="172" fill="#9da7b3" font-size="11" text-anchor="end">0</text>
+<path d="M 66 139 H 622" stroke="#30363d"/>
+<text x="51" y="143" fill="#9da7b3" font-size="11" text-anchor="end">1</text>
+<path d="M 66 110 H 622" stroke="#30363d"/>
+<text x="51" y="114" fill="#9da7b3" font-size="11" text-anchor="end">2</text>
+<path d="M 66 81 H 622" stroke="#30363d"/>
+<text x="51" y="85" fill="#9da7b3" font-size="11" text-anchor="end">3</text>
+<path d="M 66 52 H 622" stroke="#30363d"/>
+<text x="51" y="56" fill="#9da7b3" font-size="11" text-anchor="end">4</text>
+<text x="66" y="193" fill="#9da7b3" font-size="11" text-anchor="middle">12/17</text>
+<text x="158.667" y="193" fill="#9da7b3" font-size="11" text-anchor="middle">12/18</text>
+<text x="251.333" y="193" fill="#9da7b3" font-size="11" text-anchor="middle">12/19</text>
+<text x="344" y="193" fill="#9da7b3" font-size="11" text-anchor="middle">12/20</text>
+<text x="436.667" y="193" fill="#9da7b3" font-size="11" text-anchor="middle">12/21</text>
+<text x="529.333" y="193" fill="#9da7b3" font-size="11" text-anchor="middle">12/22</text>
+<text x="622" y="193" fill="#9da7b3" font-size="11" text-anchor="middle">12/23</text>
+<text x="340" y="112" fill="#c9d1d9" font-size="13" text-anchor="middle">첫 비교값을 수집 중입니다</text>
+</g>
+</svg>
