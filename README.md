@@ -1,5 +1,7 @@
 # 안녕하세요, adsb12입니다 👋
 
+<img src="assets/rabbit-terminal.gif" alt="터미널 앞에 앉은 도트 토끼 애니메이션" width="240" />
+
 **SAP 시스템 연계(EAI) · Java · 데스크톱 도구**
 
 Classic ASP와 Java로 웹 개발을 했고, 지금은 SAP 시스템 연계를 담당하고 있습니다. 개인 프로젝트에서는 일상에 필요한 데스크톱 도구와 웹 앱을 만듭니다.
