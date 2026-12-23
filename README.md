@@ -20,3 +20,11 @@ Classic ASP와 Java로 웹 개발을 했고, 지금은 SAP 시스템 연계를 �
 ## 📚 학습 기록
 
 - [Spring 학습](https://github.com/adsb12/spring_study) · [JPA 기초](https://github.com/adsb12/jpa_basic) · [JPA 실습](https://github.com/adsb12/jpa_study)
+
+## 📊 최근 7일 저장소 방문
+
+<!-- traffic:start -->
+
+첫 집계가 완료되면 저장소별 일일 고유 방문자 수를 표시합니다.
+
+<!-- traffic:end -->
