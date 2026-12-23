@@ -1,4 +1,4 @@
-"""Archive daily GitHub views and refresh the public seven-day summary."""
+"""Archive daily GitHub views."""
 import csv
 import json
 import os
@@ -14,9 +14,6 @@ REPOSITORIES = {
 }
 HISTORY = Path("traffic/daily.csv")
 FIELDS = ("date", "repository", "unique_visitors", "views")
-README = Path("README.md")
-START = "<!-- traffic:start -->"
-END = "<!-- traffic:end -->"
 
 
 def fetch_rows(repository, token, today):
@@ -50,9 +47,6 @@ def main():
     if not token:
         raise SystemExit("Set the TRAFFIC_READ_TOKEN Actions repository secret.")
     today = datetime.now(UTC).date()
-    original = README.read_text(encoding="utf-8")
-    before, remaining = original.split(START, 1)
-    _, after = remaining.split(END, 1)
     history = {}
     if HISTORY.exists():
         with HISTORY.open(newline="", encoding="utf-8") as source:
@@ -61,20 +55,11 @@ def main():
         for row in fetch_rows(repository, token, today):
             history[(row["date"], repository)] = row
 
-    columns = ["날짜 (UTC)", *REPOSITORIES.values()]
-    table = ["| " + " | ".join(columns) + " |", "| " + " | ".join(["---"] + ["---:"] * len(REPOSITORIES)) + " |"]
-    for ago in range(1, 8):
-        day = (today - timedelta(days=ago)).isoformat()
-        visitors = [history[(day, name)]["unique_visitors"] for name in REPOSITORIES]
-        table.append("| " + " | ".join([day, *visitors]) + " |")
-    summary = "\n\n저장소별 일일 고유 방문자 수입니다.\n\n" + "\n".join(table)
-    summary += "\n\n[누적 일별 기록 (CSV)](traffic/daily.csv)\n\n"
     HISTORY.parent.mkdir(exist_ok=True)
     with HISTORY.open("w", newline="", encoding="utf-8") as destination:
         writer = csv.DictWriter(destination, fieldnames=FIELDS)
         writer.writeheader()
         writer.writerows(history[key] for key in sorted(history))
-    README.write_text(before + START + summary + END + after, encoding="utf-8")
 
 
 if __name__ == "__main__":
