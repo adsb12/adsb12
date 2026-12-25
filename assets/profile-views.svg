@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="680" height="220" viewBox="0 0 680 220" role="img" aria-labelledby="title desc">
 <title id="title">최근 7일 프로필 조회수 추정</title>
-<desc id="desc">12/18: 집계 대기, 12/19: 집계 대기, 12/20: 집계 대기, 12/21: 집계 대기, 12/22: 집계 대기, 12/23: 집계 대기, 12/24: 8</desc>
+<desc id="desc">12/19: 집계 대기, 12/20: 집계 대기, 12/21: 집계 대기, 12/22: 집계 대기, 12/23: 집계 대기, 12/24: 8, 12/25: 0</desc>
 <rect x="1" y="1" width="678" height="218" rx="15" fill="#0d1117" stroke="#30363d"/>
 <g font-family="system-ui, sans-serif">
 <text x="28" y="30" fill="#e6edf3" font-size="16" font-weight="600">일일 프로필 조회수 (추정)</text>
@@ -14,13 +14,15 @@
 <text x="51" y="85" fill="#9da7b3" font-size="11" text-anchor="end">6</text>
 <path d="M 66 52 H 622" stroke="#30363d"/>
 <text x="51" y="56" fill="#9da7b3" font-size="11" text-anchor="end">8</text>
-<text x="66" y="193" fill="#9da7b3" font-size="11" text-anchor="middle">12/18</text>
-<text x="158.667" y="193" fill="#9da7b3" font-size="11" text-anchor="middle">12/19</text>
-<text x="251.333" y="193" fill="#9da7b3" font-size="11" text-anchor="middle">12/20</text>
-<text x="344" y="193" fill="#9da7b3" font-size="11" text-anchor="middle">12/21</text>
-<text x="436.667" y="193" fill="#9da7b3" font-size="11" text-anchor="middle">12/22</text>
-<text x="529.333" y="193" fill="#9da7b3" font-size="11" text-anchor="middle">12/23</text>
-<text x="622" y="193" fill="#9da7b3" font-size="11" text-anchor="middle">12/24</text>
-<circle cx="622" cy="52" r="4" fill="#3fb950"><title>12/24: 8회</title></circle>
+<text x="66" y="193" fill="#9da7b3" font-size="11" text-anchor="middle">12/19</text>
+<text x="158.667" y="193" fill="#9da7b3" font-size="11" text-anchor="middle">12/20</text>
+<text x="251.333" y="193" fill="#9da7b3" font-size="11" text-anchor="middle">12/21</text>
+<text x="344" y="193" fill="#9da7b3" font-size="11" text-anchor="middle">12/22</text>
+<text x="436.667" y="193" fill="#9da7b3" font-size="11" text-anchor="middle">12/23</text>
+<text x="529.333" y="193" fill="#9da7b3" font-size="11" text-anchor="middle">12/24</text>
+<circle cx="529.333" cy="52" r="4" fill="#3fb950"><title>12/24: 8회</title></circle>
+<text x="622" y="193" fill="#9da7b3" font-size="11" text-anchor="middle">12/25</text>
+<path d="M 529.333 52 L 622 168" fill="none" stroke="#3fb950" stroke-width="2.5"/>
+<circle cx="622" cy="168" r="4" fill="#3fb950"><title>12/25: 0회</title></circle>
 </g>
 </svg>
